@@ -110,4 +110,11 @@ footer {
   h1 {
     font-size: 20px;
   }
+  video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 12px;
+  display: block;
+  } 
 }
